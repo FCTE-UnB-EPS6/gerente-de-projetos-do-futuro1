@@ -6,6 +6,8 @@ from fastapi import FastAPI
 from pydantic import BaseModel, Field
 
 from gpf import __version__
+from gpf.agents.base import ProposalStatus
+from gpf.agents.selective_risk import DecisionReason, DeliveryDecision, recommend_risk_response
 from gpf.domain.risk import Risk
 
 app = FastAPI(
@@ -16,7 +18,7 @@ app = FastAPI(
 
 
 class RiskIn(BaseModel):
-    code: str = Field(min_length=1)
+    code: str = Field(min_length=1, pattern=r"\S")
     description: str
     probability: int = Field(ge=1, le=5)
     impact: int = Field(ge=1, le=5)
@@ -29,6 +31,29 @@ class RiskOut(RiskIn):
     level: str
 
 
+class RiskRecommendationIn(RiskIn):
+    evidence_ref: str | None = Field(
+        default=None, max_length=250, description="Identificador informado; a fonte não é consultada."
+    )
+
+
+class ProposalOut(BaseModel):
+    agent: str
+    summary: str
+    rationale: str
+    status: ProposalStatus
+
+
+class RiskRecommendationOut(BaseModel):
+    risk_code: str
+    score: int
+    level: str
+    decision: DeliveryDecision
+    reason: DecisionReason
+    evidence_ref: str | None
+    proposal: ProposalOut | None
+
+
 @app.get("/health")
 def health() -> dict[str, str]:
     return {"status": "ok", "version": __version__}
@@ -38,3 +63,29 @@ def health() -> dict[str, str]:
 def assess_risk(payload: RiskIn) -> RiskOut:
     risk = Risk(**payload.model_dump())
     return RiskOut(**payload.model_dump(), score=risk.score, level=risk.level.value)
+
+
+@app.post("/risks/recommend", response_model=RiskRecommendationOut)
+def recommend_risk(payload: RiskRecommendationIn) -> RiskRecommendationOut:
+    """Avalia a entrega de uma proposta sem registrar aprovação nem alterar dados."""
+    risk = Risk(**payload.model_dump(exclude={"evidence_ref"}))
+    result = recommend_risk_response(risk, payload.evidence_ref)
+    proposal = result.proposal
+    return RiskRecommendationOut(
+        risk_code=risk.code,
+        score=risk.score,
+        level=risk.level.value,
+        decision=result.decision,
+        reason=result.reason,
+        evidence_ref=result.evidence_ref,
+        proposal=(
+            ProposalOut(
+                agent=proposal.agent,
+                summary=proposal.summary,
+                rationale=proposal.rationale,
+                status=proposal.status,
+            )
+            if proposal is not None
+            else None
+        ),
+    )
