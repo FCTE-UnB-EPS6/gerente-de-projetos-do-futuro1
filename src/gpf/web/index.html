@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#142c28">
+  <title>Gerente de Projetos do Futuro</title>
+  <link rel="stylesheet" href="/assets/gpf.css">
+  <script type="module" src="/assets/gpf.js"></script>
+</head>
+<body>
+  <a class="skip" href="#conteudo">Ir para o conteúdo</a>
+  <div class="shell">
+    <aside class="sidebar">
+      <a class="brand" href="#inicio"><span class="brand-icon" aria-hidden="true">G</span><span>GPF<small>Gerente de Projetos do Futuro</small></span></a>
+      <nav aria-label="Navegação principal">
+        <p class="nav-caption">ÁREA DE TRABALHO</p>
+        <a href="#inicio" data-route="inicio"><span aria-hidden="true">01</span> Visão geral</a>
+        <a href="#avaliar" data-route="avaliar"><span aria-hidden="true">02</span> Avaliar risco</a>
+        <a href="#recomendar" data-route="recomendar"><span aria-hidden="true">03</span> Recomendar resposta</a>
+      </nav>
+      <div class="side-footer">
+        <a href="/docs">Documentação da API <span aria-hidden="true">↗</span></a>
+        <small>FCTE / UnB · EPS6</small>
+      </div>
+    </aside>
+    <main id="conteudo" tabindex="-1">
+      <header class="topbar">
+        <p>ESPAÇO DE TRABALHO <span aria-hidden="true">/</span> GESTÃO DE RISCOS</p>
+        <button class="health" id="health" type="button" title="Verificar serviço novamente"><span aria-hidden="true"></span><span id="health-label" role="status">Verificando API…</span></button>
+      </header>
+      <noscript><p class="notice">Ative o JavaScript para navegar e enviar formulários. A <a href="/docs">documentação da API</a> continua disponível.</p></noscript>
+      <section id="overview" aria-labelledby="overview-title">
+        <div class="hero">
+          <p class="eyebrow">CENTRAL DE GESTÃO DE RISCOS</p>
+          <h1 id="overview-title" tabindex="-1">Decida como tratar um risco.</h1>
+          <p>Avalie probabilidade e impacto. Quando houver uma recomendação, saiba se ela precisa de evidência ou de revisão humana antes de avançar.</p>
+          <a class="button primary" href="#avaliar">Começar avaliação <span aria-hidden="true">→</span></a>
+        </div>
+        <h2 class="section-title">Ferramentas disponíveis</h2>
+        <div class="cards">
+          <a class="card" href="#avaliar">
+            <span class="card-index">01 · CLASSIFICAÇÃO</span>
+            <h3>Avaliar risco <span aria-hidden="true">↗</span></h3>
+            <p>Calcule a pontuação e obtenha a classificação de risco pela API.</p>
+          </a>
+          <a class="card" href="#recomendar">
+            <span class="card-index">02 · APOIO À DECISÃO</span>
+            <h3>Recomendar resposta <span aria-hidden="true">↗</span></h3>
+            <p>Entenda o que o sistema pode propor e o que continua sob revisão.</p>
+          </a>
+        </div>
+        <p class="notice">Este módulo não grava um cadastro de riscos, verifica fontes nem aprova propostas. Os dados do formulário ficam na aba atual e são enviados à API local apenas quando você solicita uma avaliação ou recomendação.</p>
+      </section>
+      <section id="workspace" aria-labelledby="work-title" hidden>
+        <header class="work-header">
+          <p class="eyebrow" id="work-kicker"></p>
+          <h1 id="work-title" tabindex="-1"></h1>
+          <p id="work-description"></p>
+        </header>
+        <div class="work-grid">
+          <form class="panel" id="risk-form">
+            <div class="panel-head"><h2>Dados do risco</h2><button class="text-button" id="example" type="button">Usar exemplo</button></div>
+            <div class="form-grid">
+              <label>Código <input name="code" placeholder="Ex.: R-01" required></label>
+              <label>Responsável <input name="owner" placeholder="Ex.: Equipe do projeto" required></label>
+              <label class="full">Descrição <textarea name="description" rows="3" required placeholder="Descreva a situação e seu possível efeito."></textarea></label>
+              <label>Probabilidade <small>1 = rara · 5 = quase certa</small><select name="probability" required><option value="">Selecione</option><option>1</option><option>2</option><option>3</option><option>4</option><option>5</option></select></label>
+              <label>Impacto <small>1 = muito baixo · 5 = muito alto</small><select name="impact" required><option value="">Selecione</option><option>1</option><option>2</option><option>3</option><option>4</option><option>5</option></select></label>
+              <label class="full">Resposta planejada <small>Opcional. Informe se já existe uma ação definida.</small><input name="response" placeholder="Ex.: Planejar uma revisão com a equipe"></label>
+              <label class="full" id="evidence-field" hidden>Referência de evidência <small>Opcional. Identificador ou trecho de origem, não verificado pela API.</small><input name="evidence_ref" maxlength="250" placeholder="Ex.: ATA-042#p3"></label>
+            </div>
+            <div class="form-actions"><button class="button primary" type="submit" id="submit"></button><button class="button secondary" type="reset">Limpar</button></div>
+          </form>
+          <div class="panel output">
+            <h2>Resultado</h2>
+            <div id="result" role="status" aria-live="polite" aria-atomic="true"></div>
+          </div>
+        </div>
+      </section>
+    </main>
+  </div>
+</body>
+</html>
