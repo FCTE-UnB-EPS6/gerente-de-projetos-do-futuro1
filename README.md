@@ -39,7 +39,7 @@ python3.12 -m venv .venv && source .venv/bin/activate
 pip install -e ".[dev]"
 pre-commit install
 make test        # testes
-make run         # API em http://localhost:8000 (docs em /docs)
+make run         # interface em http://localhost:8000 (API documentada em /docs)
 ```
 
 ### Opção 3 — Docker
@@ -49,11 +49,27 @@ docker build -t gpf .
 docker run -p 8000:8000 gpf
 ```
 
+## Interface web
+
+Abra `http://localhost:8000/` (ou `http://127.0.0.1:18080/` no Daten) para
+navegar entre visão geral, avaliação de riscos e recomendações. A interface
+consulta a API real no mesmo endereço. Não registra riscos, verifica fontes
+nem aprova propostas; campos preenchidos ficam apenas na aba atual.
+
+Para repetir o teste de navegador da CI com a aplicação rodando na porta 8000:
+
+```bash
+npm ci --ignore-scripts
+npx --no-install playwright install chromium
+GPF_TEST_URL=http://127.0.0.1:8000 npm run test:browser
+```
+
 ## Estrutura
 
 ```
 src/gpf/
   api/          # camada HTTP (FastAPI)
+  web/          # interface estática servida junto da API
   domain/       # entidades e regras de GP (projeto, riscos, estágios)
   agents/       # agentes de IA (contratos e implementações)
 tests/          # testes automatizados

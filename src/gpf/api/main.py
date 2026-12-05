@@ -2,7 +2,11 @@
 
 from __future__ import annotations
 
+from pathlib import Path
+
 from fastapi import FastAPI
+from fastapi.responses import FileResponse
+from fastapi.staticfiles import StaticFiles
 from pydantic import BaseModel, Field
 
 from gpf import __version__
@@ -15,6 +19,28 @@ app = FastAPI(
     version=__version__,
     description="Gerência de projetos AI-First — PMBOK 8, PRINCE2 7 e PM4R.",
 )
+
+
+WEB = Path(__file__).resolve().parent.parent / "web"
+
+app.mount("/assets", StaticFiles(directory=WEB / "assets"), name="assets")
+
+
+@app.get("/", include_in_schema=False)
+def web_app() -> FileResponse:
+    return FileResponse(
+        WEB / "index.html",
+        media_type="text/html",
+        headers={
+            "Cache-Control": "no-cache",
+            "Content-Security-Policy": (
+                "default-src 'self'; script-src 'self'; style-src 'self'; "
+                "base-uri 'none'; form-action 'self'; frame-ancestors 'none'; object-src 'none'"
+            ),
+            "X-Content-Type-Options": "nosniff",
+            "Referrer-Policy": "no-referrer",
+        },
+    )
 
 
 class RiskIn(BaseModel):
