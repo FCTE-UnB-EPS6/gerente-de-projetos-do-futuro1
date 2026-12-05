@@ -12,6 +12,7 @@ from pydantic import BaseModel, Field
 from gpf import __version__
 from gpf.agents.base import ProposalStatus
 from gpf.agents.selective_risk import DecisionReason, DeliveryDecision, recommend_risk_response
+from gpf.api.insights import router as insights_router
 from gpf.domain.risk import Risk
 
 app = FastAPI(
@@ -24,12 +25,12 @@ app = FastAPI(
 WEB = Path(__file__).resolve().parent.parent / "web"
 
 app.mount("/assets", StaticFiles(directory=WEB / "assets"), name="assets")
+app.include_router(insights_router)
 
 
-@app.get("/", include_in_schema=False)
-def web_app() -> FileResponse:
+def html_page(name: str) -> FileResponse:
     return FileResponse(
-        WEB / "index.html",
+        WEB / name,
         media_type="text/html",
         headers={
             "Cache-Control": "no-cache",
@@ -41,6 +42,16 @@ def web_app() -> FileResponse:
             "Referrer-Policy": "no-referrer",
         },
     )
+
+
+@app.get("/", include_in_schema=False)
+def web_app() -> FileResponse:
+    return html_page("index.html")
+
+
+@app.get("/saude", include_in_schema=False)
+def project_health_app() -> FileResponse:
+    return html_page("health.html")
 
 
 class RiskIn(BaseModel):

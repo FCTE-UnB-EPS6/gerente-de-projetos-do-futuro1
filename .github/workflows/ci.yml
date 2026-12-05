@@ -63,6 +63,7 @@ jobs:
           export CHROMIUM_PATH="$(command -v google-chrome || true)"
           if [ -z "$CHROMIUM_PATH" ]; then npx --no-install playwright install --with-deps --only-shell chromium; fi
           npm run test:browser
+          node tests/insights-browser.mjs
       - name: Logs do GPF em caso de falha
         if: failure()
         env:

@@ -1,0 +1,464 @@
+group_id,sector,source_sector_code,source_sector,commitment_usd,approval_date,closing_date,source_status
+P078990,Educação,EX,Education,15000000,2004-09-02,2011-06-30,Closed
+P083809,"Indústria, comércio e serviços",YX,"Industry, Trade and Services",70000000,2004-09-02,2013-02-28,Closed
+P051370,Saúde,HX,Health,40000000,2004-09-09,2011-12-31,Closed
+P085708,"Água, saneamento e resíduos",WX,"Water, Sanitation and Waste Management",29900000,2004-09-09,2012-12-31,Closed
+P008791,Transportes,TX,Transportation,150000000,2004-09-16,2005-03-31,Closed
+P078458,Administração pública,BX,Public Administration,25000000,2004-09-16,2010-05-31,Closed
+P081771,Tecnologia e comunicações,CX,Information and Communications Technologies,53000000,2004-09-21,2013-12-31,Closed
+P082597,Setor financeiro,FX,Financial Sector,100000000,2004-09-23,2005-03-31,Closed
+P082618,Transportes,TX,Transportation,110000000,2004-10-14,2011-12-31,Closed
+P083250,"Indústria, comércio e serviços",YX,"Industry, Trade and Services",18000000,2004-10-14,2013-03-31,Closed
+P083400,Administração pública,BX,Public Administration,5000000,2004-10-14,2010-09-30,Closed
+P083894,"Agricultura, pesca e florestas",AX,"Agriculture, Fishing and Forestry",4960000,2004-10-28,2005-10-31,Closed
+P083453,Proteção social,SX,Social Protection,3000000,2004-11-09,2011-03-31,Closed
+P083620,Transportes,TX,Transportation,225000000,2004-11-16,2009-12-31,Closed
+P074688,Energia e extrativas,LX,Energy and Extractives,220000000,2004-11-18,2014-06-30,Closed
+P078673,Saúde,HX,Health,20000000,2004-11-18,2005-12-31,Closed
+P083711,Energia e extrativas,LX,Energy and Extractives,25000000,2004-11-30,2005-12-31,Closed
+P086518,Setor financeiro,FX,Financial Sector,120000000,2004-11-30,2013-06-30,Closed
+P040631,Tecnologia e comunicações,CX,Information and Communications Technologies,40000000,2004-12-14,2005-12-31,Closed
+P074065,Educação,EX,Education,30000000,2004-12-14,2005-12-31,Closed
+P088150,Proteção social,SX,Social Protection,139990000,2004-12-14,2013-06-30,Closed
+P078457,Energia e extrativas,LX,Energy and Extractives,45000000,2004-12-16,2005-06-30,Closed
+P073763,"Água, saneamento e resíduos",WX,"Water, Sanitation and Waste Management",112640000,2004-12-21,2013-06-30,Closed
+P077856,"Agricultura, pesca e florestas",AX,"Agriculture, Fishing and Forestry",620000000,2004-12-21,2012-06-30,Closed
+P081616,Tecnologia e comunicações,CX,Information and Communications Technologies,12250000,2005-01-06,2010-06-30,Closed
+P084736,Administração pública,BX,Public Administration,27000000,2005-01-27,2009-06-30,Closed
+P090194,Energia e extrativas,LX,Energy and Extractives,25000000,2005-01-27,2010-04-30,Closed
+P068752,Transportes,TX,Transportation,100000000,2005-02-15,2010-06-30,Closed
+P082952,Administração pública,BX,Public Administration,20000000,2005-02-15,2014-06-30,Closed
+P078860,Saúde,HX,Health,15000000,2005-02-22,2006-03-31,Closed
+P082627,"Indústria, comércio e serviços",YX,"Industry, Trade and Services",105000000,2005-03-10,2011-06-30,Closed
+P088994,"Agricultura, pesca e florestas",AX,"Agriculture, Fishing and Forestry",123000000,2005-03-15,2009-12-31,Closed
+P092019,Transportes,TX,Transportation,160000000,2005-03-24,2012-06-05,Closed
+P076730,Proteção social,SX,Social Protection,45680000,2005-03-29,2010-12-31,Closed
+P039994,Administração pública,BX,Public Administration,15000000,2005-04-05,2006-12-31,Closed
+P088220,Administração pública,BX,Public Administration,130000000,2005-04-05,2012-08-31,Closed
+P079628,Proteção social,SX,Social Protection,16000000,2005-04-21,2013-06-30,Closed
+P069862,Tecnologia e comunicações,CX,Information and Communications Technologies,100000000,2005-04-28,2011-12-31,Closed
+P074841,Educação,EX,Education,300000000,2005-04-28,2011-12-31,Closed
+P094513,"Água, saneamento e resíduos",WX,"Water, Sanitation and Waste Management",465000000,2005-05-03,2011-12-31,Closed
+P083341,Energia e extrativas,LX,Energy and Extractives,48000000,2005-05-17,2011-12-31,Closed
+P084583,Saúde,HX,Health,138700000,2005-05-17,2011-03-31,Closed
+P093568,Setor financeiro,FX,Financial Sector,305000000,2005-05-17,2010-06-30,Closed
+P071170,"Agricultura, pesca e florestas",AX,"Agriculture, Fishing and Forestry",120000000,2005-05-26,2012-10-31,Closed
+P076884,"Água, saneamento e resíduos",WX,"Water, Sanitation and Waste Management",224000000,2005-05-26,2010-12-31,Closed
+P083051,"Indústria, comércio e serviços",YX,"Industry, Trade and Services",28400000,2005-05-26,2014-03-31,Closed
+P088619,Educação,EX,Education,82000000,2005-05-26,2012-06-30,Closed
+P090418,Setor financeiro,FX,Financial Sector,25000000,2005-05-31,2012-09-30,Closed
+P098129,Energia e extrativas,LX,Energy and Extractives,50000000,2006-12-07,2007-12-31,Closed
+P102288,Energia e extrativas,LX,Energy and Extractives,120000000,2006-12-07,2014-06-30,Closed
+P082651,Transportes,TX,Transportation,60000000,2006-12-12,2014-12-31,Closed
+P097921,Proteção social,SX,Social Protection,180000000,2006-12-12,2015-03-15,Closed
+P099059,Energia e extrativas,LX,Energy and Extractives,40000000,2006-12-12,2013-12-31,Closed
+P100026,"Água, saneamento e resíduos",WX,"Water, Sanitation and Waste Management",100000000,2006-12-12,2011-07-31,Closed
+P101570,Tecnologia e comunicações,CX,Information and Communications Technologies,30000000,2006-12-12,2007-12-31,Closed
+P087106,Administração pública,BX,Public Administration,62300000,2006-12-14,2015-09-01,Closed
+P088964,Administração pública,BX,Public Administration,100000000,2006-12-14,2012-12-31,Closed
+P090592,Proteção social,SX,Social Protection,154000000,2006-12-14,2014-12-31,Closed
+P095575,Administração pública,BX,Public Administration,10000000,2006-12-14,2007-06-30,Closed
+P070958,Setor financeiro,FX,Financial Sector,20000000,2006-12-19,2014-12-31,Closed
+P082295,Transportes,TX,Transportation,124700000,2006-12-19,2014-11-30,Closed
+P095570,Transportes,TX,Transportation,50000000,2006-12-19,2013-12-31,Closed
+P099321,Administração pública,BX,Public Administration,3500000,2006-12-19,2012-06-30,Closed
+P101335,Administração pública,BX,Public Administration,200000000,2006-12-19,2007-12-31,Closed
+P075174,Energia e extrativas,LX,Energy and Extractives,225000000,2007-01-11,2010-06-30,Closed
+P100935,Proteção social,SX,Social Protection,8000000,2007-01-11,2010-03-31,Closed
+P100342,"Agricultura, pesca e florestas",AX,"Agriculture, Fishing and Forestry",18200000,2007-01-19,2011-07-31,Closed
+P081823,Administração pública,BX,Public Administration,56000000,2007-01-30,2014-03-31,Closed
+P100390,"Água, saneamento e resíduos",WX,"Water, Sanitation and Waste Management",32000000,2007-02-20,2011-12-30,Closed
+P090967,Proteção social,SX,Social Protection,60000000,2007-02-22,2014-06-30,Closed
+P096263,Administração pública,BX,Public Administration,34960000,2007-02-22,2014-06-30,Closed
+P093460,Setor financeiro,FX,Financial Sector,28000000,2007-03-08,2008-06-30,Closed
+P094539,Setor financeiro,FX,Financial Sector,14200000,2007-03-08,2010-12-31,Closed
+P088544,Educação,EX,Education,8100000,2007-03-21,2013-06-30,Closed
+P084967,"Água, saneamento e resíduos",WX,"Water, Sanitation and Waste Management",83750000,2007-03-22,2014-12-31,Closed
+P098548,"Indústria, comércio e serviços",YX,"Industry, Trade and Services",30000000,2007-03-27,2008-06-30,Closed
+P100807,Energia e extrativas,LX,Energy and Extractives,10000000,2007-03-27,2007-12-31,Closed
+P094103,Tecnologia e comunicações,CX,Information and Communications Technologies,164500000,2007-03-29,2016-12-31,Closed
+P095657,Saúde,HX,Health,190000000,2007-04-24,2008-06-30,Closed
+P102262,Educação,EX,Education,42000000,2007-04-24,2013-11-30,Closed
+P069208,Administração pública,BX,Public Administration,300000000,2007-04-26,2011-07-31,Closed
+P095520,Administração pública,BX,Public Administration,26000000,2007-05-01,2015-06-12,Closed
+P084002,Transportes,TX,Transportation,80000000,2007-05-29,2015-08-31,Closed
+P084027,"Indústria, comércio e serviços",YX,"Industry, Trade and Services",10000000,2007-05-29,2013-01-31,Closed
+P094341,Saúde,HX,Health,197400000,2007-05-30,2008-10-31,Closed
+P098889,"Agricultura, pesca e florestas",AX,"Agriculture, Fishing and Forestry",15000000,2007-05-30,2013-03-31,Closed
+P098948,Transportes,TX,Transportation,133410000,2007-05-30,2012-12-31,Closed
+P091077,Administração pública,BX,Public Administration,225000000,2007-05-31,2015-06-30,Closed
+P110614,Proteção social,SX,Social Protection,20800000,2008-09-23,2012-06-30,Closed
+P106684,"Indústria, comércio e serviços",YX,"Industry, Trade and Services",300000000,2008-09-25,2017-03-15,Closed
+P113002,"Agricultura, pesca e florestas",AX,"Agriculture, Fishing and Forestry",16700000,2008-09-29,2014-09-30,Closed
+P086669,Saúde,HX,Health,28300000,2008-09-30,2013-12-31,Closed
+P104960,"Água, saneamento e resíduos",WX,"Water, Sanitation and Waste Management",25000000,2008-09-30,2014-06-30,Closed
+P106369,Tecnologia e comunicações,CX,Information and Communications Technologies,24000000,2008-09-30,2015-07-31,Closed
+P102040,"Indústria, comércio e serviços",YX,"Industry, Trade and Services",10000000,2008-10-07,2009-06-30,Closed
+P101229,"Agricultura, pesca e florestas",AX,"Agriculture, Fishing and Forestry",160000000,2008-10-21,2009-11-30,Closed
+P112312,Proteção social,SX,Social Protection,200000000,2008-10-21,2009-12-31,Closed
+P088759,"Indústria, comércio e serviços",YX,"Industry, Trade and Services",60000000,2008-10-30,2017-12-31,Closed
+P100657,Saúde,HX,Health,59000000,2008-11-04,2015-12-31,Closed
+P111272,Transportes,TX,Transportation,109000000,2008-11-06,2018-06-30,Closed
+P112258,Setor financeiro,FX,Financial Sector,1010000000,2008-11-06,2012-12-31,Closed
+P107998,"Água, saneamento e resíduos",WX,"Water, Sanitation and Waste Management",40000000,2008-11-25,2017-10-31,Closed
+P096556,Energia e extrativas,LX,Energy and Extractives,120000000,2008-12-02,2014-06-30,Closed
+P101156,Tecnologia e comunicações,CX,Information and Communications Technologies,20000000,2008-12-02,2014-09-30,Closed
+P099833,"Indústria, comércio e serviços",YX,"Industry, Trade and Services",50000000,2008-12-04,2016-02-29,Closed
+P106906,Administração pública,BX,Public Administration,16200000,2008-12-09,2016-02-29,Closed
+P106528,Administração pública,BX,Public Administration,17240000,2008-12-11,2013-12-31,Closed
+P096840,Setor financeiro,FX,Financial Sector,500000000,2008-12-16,2009-06-30,Closed
+P106855,Educação,EX,Education,50000000,2008-12-16,2013-12-31,Closed
+P101211,Educação,EX,Education,636500000,2008-12-18,2011-12-31,Closed
+P113084,Transportes,TX,Transportation,150000000,2008-12-18,2012-01-31,Closed
+P107365,Energia e extrativas,LX,Energy and Extractives,500000000,2008-12-22,2009-06-30,Closed
+P096648,Energia e extrativas,LX,Energy and Extractives,150000000,2009-01-15,2017-05-31,Closed
+P101321,Transportes,TX,Transportation,100000000,2009-01-15,2010-01-15,Closed
+P107498,"Água, saneamento e resíduos",WX,"Water, Sanitation and Waste Management",30000000,2009-01-22,2009-12-31,Closed
+P105669,"Indústria, comércio e serviços",YX,"Industry, Trade and Services",18000000,2009-01-29,2013-06-25,Closed
+P095563,Saúde,HX,Health,15000000,2009-02-17,2015-12-31,Closed
+P107037,"Água, saneamento e resíduos",WX,"Water, Sanitation and Waste Management",90000000,2009-02-24,2016-07-31,Closed
+P115486,Transportes,TX,Transportation,25000000,2009-02-24,2013-12-31,Closed
+P108583,Transportes,TX,Transportation,16000000,2009-02-25,2012-12-31,Closed
+P115642,Educação,EX,Education,100000000,2009-02-26,2010-08-31,Closed
+P115199,Energia e extrativas,LX,Energy and Extractives,2000000000,2009-03-03,2010-12-31,Closed
+P096711,Administração pública,BX,Public Administration,50000000,2009-03-05,2010-03-31,Closed
+P095388,Setor financeiro,FX,Financial Sector,250000000,2009-03-24,2011-06-30,Closed
+P107741,"Agricultura, pesca e florestas",AX,"Agriculture, Fishing and Forestry",40000000,2009-03-24,2010-06-30,Closed
+P106963,Saúde,HX,Health,20000000,2009-03-26,2009-09-30,Closed
+P110803,Educação,EX,Education,150000000,2009-03-31,2014-07-31,Closed
+P111064,Setor financeiro,FX,Financial Sector,12000000,2009-03-31,2016-06-30,Closed
+P111679,Transportes,TX,Transportation,8000000,2009-03-31,2015-05-31,Closed
+P100620,"Agricultura, pesca e florestas",AX,"Agriculture, Fishing and Forestry",64000000,2009-04-02,2015-06-30,Closed
+P112334,Energia e extrativas,LX,Energy and Extractives,75000000,2009-04-06,2016-06-30,Closed
+P101177,Administração pública,BX,Public Administration,330000000,2009-04-09,2015-09-08,Closed
+P107559,Transportes,TX,Transportation,300000000,2009-04-16,2016-12-31,Closed
+P110644,"Indústria, comércio e serviços",YX,"Industry, Trade and Services",8000000,2009-04-30,2014-06-30,Closed
+P096812,Proteção social,SX,Social Protection,90000000,2009-05-05,2017-04-30,Closed
+P113457,Proteção social,SX,Social Protection,100000000,2009-05-05,2011-03-01,Closed
+P109224,"Agricultura, pesca e florestas",AX,"Agriculture, Fishing and Forestry",120000000,2010-06-22,2018-06-25,Closed
+P117692,Transportes,TX,Transportation,25400000,2010-06-23,2011-01-31,Closed
+P112625,Transportes,TX,Transportation,25000000,2010-06-24,2010-12-31,Closed
+P118610,Educação,EX,Education,100000000,2010-06-24,2017-10-31,Closed
+P074091,Saúde,HX,Health,100000000,2010-06-29,2018-06-30,Closed
+P112956,Transportes,TX,Transportation,190000000,2010-06-29,2017-05-31,Closed
+P117278,Educação,EX,Education,90000000,2010-06-29,2011-06-30,Closed
+P104760,"Água, saneamento e resíduos",WX,"Water, Sanitation and Waste Management",20000000,2010-07-27,2016-12-31,Closed
+P111598,Energia e extrativas,LX,Energy and Extractives,150000000,2010-08-26,2016-12-31,Closed
+P121328,Setor financeiro,FX,Financial Sector,57400000,2010-09-07,2015-09-30,Closed
+P112227,Proteção social,SX,Social Protection,6300000,2010-09-30,2012-01-31,Closed
+P113032,"Agricultura, pesca e florestas",AX,"Agriculture, Fishing and Forestry",150000000,2010-09-30,2017-04-30,Closed
+P115217,"Água, saneamento e resíduos",WX,"Water, Sanitation and Waste Management",50000000,2010-09-30,2017-06-30,Closed
+P110018,Tecnologia e comunicações,CX,Information and Communications Technologies,4200000,2010-10-14,2015-07-31,Closed
+P116919,Energia e extrativas,LX,Energy and Extractives,78000000,2010-11-16,2015-04-30,Closed
+P110752,Administração pública,BX,Public Administration,20000000,2010-11-18,2016-06-30,Closed
+P114154,"Indústria, comércio e serviços",YX,"Industry, Trade and Services",1000000000,2010-11-18,2013-06-30,Closed
+P113069,Administração pública,BX,Public Administration,24750000,2010-11-30,2011-11-30,Closed
+P115647,Tecnologia e comunicações,CX,Information and Communications Technologies,24000000,2010-11-30,2016-06-30,Closed
+P118701,Proteção social,SX,Social Protection,150000000,2010-11-30,2014-06-30,Closed
+P106870,Saúde,HX,Health,21000000,2010-12-07,2016-05-31,Closed
+P111795,Setor financeiro,FX,Financial Sector,10000000,2010-12-07,2020-08-31,Closed
+P118561,"Indústria, comércio e serviços",YX,"Industry, Trade and Services",10000000,2010-12-16,2017-12-31,Closed
+P120211,Administração pública,BX,Public Administration,200000000,2010-12-20,2019-04-26,Closed
+P102329,"Agricultura, pesca e florestas",AX,"Agriculture, Fishing and Forestry",162700000,2011-01-11,2018-10-15,Closed
+P110671,Setor financeiro,FX,Financial Sector,40000000,2011-01-11,2014-12-31,Closed
+P114042,Proteção social,SX,Social Protection,15800000,2011-01-11,2019-07-31,Closed
+P116521,Tecnologia e comunicações,CX,Information and Communications Technologies,5000000,2011-01-11,2016-06-30,Closed
+P101336,Administração pública,BX,Public Administration,50000000,2011-01-13,2019-06-14,Closed
+P124939,"Água, saneamento e resíduos",WX,"Water, Sanitation and Waste Management",5000000,2011-01-13,2013-12-31,Closed
+P112264,Setor financeiro,FX,Financial Sector,751880000,2011-01-18,2012-01-31,Closed
+P120110,Saúde,HX,Health,15000000,2011-01-18,2014-03-30,Closed
+P095232,Administração pública,BX,Public Administration,26900000,2011-01-20,2019-06-30,Closed
+P116273,Tecnologia e comunicações,CX,Information and Communications Technologies,56600000,2011-01-20,2017-06-30,Closed
+P116656,"Água, saneamento e resíduos",WX,"Water, Sanitation and Waste Management",100000000,2011-01-20,2016-12-31,Closed
+P117652,"Indústria, comércio e serviços",YX,"Industry, Trade and Services",14900000,2011-01-20,2014-12-31,Closed
+P121394,Proteção social,SX,Social Protection,250000000,2011-01-20,2014-12-31,Closed
+P102376,Administração pública,BX,Public Administration,1800000,2011-01-31,2016-12-31,Closed
+P121611,Setor financeiro,FX,Financial Sector,16000000,2011-01-31,2020-12-31,Closed
+P122640,Saúde,HX,Health,50000000,2011-02-01,2014-08-31,Closed
+P121779,Proteção social,SX,Social Protection,19500000,2011-02-03,2017-06-30,Closed
+P111205,Tecnologia e comunicações,CX,Information and Communications Technologies,28800000,2011-02-10,2017-04-30,Closed
+P123133,"Água, saneamento e resíduos",WX,"Water, Sanitation and Waste Management",100000000,2012-05-31,2019-11-30,Closed
+P117617,"Indústria, comércio e serviços",YX,"Industry, Trade and Services",125000000,2012-06-14,2019-01-31,Closed
+P123204,"Agricultura, pesca e florestas",AX,"Agriculture, Fishing and Forestry",135000000,2012-06-26,2018-12-31,Closed
+P124715,Energia e extrativas,LX,Energy and Extractives,100000000,2012-06-26,2020-09-30,Closed
+P127204,Setor financeiro,FX,Financial Sector,50000000,2012-06-26,2021-06-30,Closed
+P111942,Administração pública,BX,Public Administration,12000000,2012-07-03,2019-01-31,Closed
+P130184,Tecnologia e comunicações,CX,Information and Communications Technologies,35000000,2012-07-12,2017-06-10,Closed
+P118783,Administração pública,BX,Public Administration,150000000,2012-07-26,2019-09-30,Closed
+P121495,Transportes,TX,Transportation,300000000,2012-07-26,2021-12-31,Closed
+P126321,Transportes,TX,Transportation,300000000,2012-08-02,2018-12-31,Closed
+P121731,Saúde,HX,Health,106000000,2012-09-06,2022-08-30,Closed
+P112901,Tecnologia e comunicações,CX,Information and Communications Technologies,150000000,2012-09-11,2018-06-30,Closed
+P127156,Transportes,TX,Transportation,450000000,2012-09-20,2021-06-30,Closed
+P102627,Saúde,HX,Health,84000000,2012-09-27,2019-12-30,Closed
+P126408,Educação,EX,Education,40000000,2012-09-27,2017-05-31,Closed
+P127203,Energia e extrativas,LX,Energy and Extractives,90000000,2012-09-27,2020-08-31,Closed
+P131763,Proteção social,SX,Social Protection,200000000,2012-09-27,2013-12-31,Closed
+P130421,Educação,EX,Education,30000000,2012-11-06,2019-12-31,Closed
+P127201,"Agricultura, pesca e florestas",AX,"Agriculture, Fishing and Forestry",70000000,2012-11-08,2013-09-30,Closed
+P125803,Transportes,TX,Transportation,66000000,2012-11-13,2020-06-30,Closed
+P130150,Setor financeiro,FX,Financial Sector,100000000,2012-11-20,2013-12-31,Closed
+P130512,"Indústria, comércio e serviços",YX,"Industry, Trade and Services",4000000,2012-12-04,2018-09-30,Closed
+P128832,"Água, saneamento e resíduos",WX,"Water, Sanitation and Waste Management",650000000,2012-12-11,2019-12-31,Closed
+P131029,Proteção social,SX,Social Protection,10000000,2012-12-13,2018-03-31,Closed
+P133791,Proteção social,SX,Social Protection,201500000,2013-01-08,2013-12-31,Closed
+P123151,Educação,EX,Education,25000000,2013-01-17,2018-03-31,Closed
+P133706,Saúde,HX,Health,440000000,2013-01-22,2013-10-31,Closed
+P127388,Educação,EX,Education,40000000,2013-01-24,2022-12-31,Closed
+P126605,Administração pública,BX,Public Administration,156000000,2013-01-29,2015-12-31,Closed
+P095554,Setor financeiro,FX,Financial Sector,20000000,2013-01-31,2017-12-31,Closed
+P126782,Transportes,TX,Transportation,45000000,2013-01-31,2022-12-31,Closed
+P125135,Transportes,TX,Transportation,40000000,2013-02-14,2017-08-07,Closed
+P127955,Administração pública,BX,Public Administration,130000000,2013-02-14,2013-12-31,Closed
+P116354,Educação,EX,Education,50000000,2013-02-28,2014-06-30,Closed
+P129663,Saúde,HX,Health,100000000,2013-02-28,2018-06-30,Closed
+P132314,Setor financeiro,FX,Financial Sector,70000000,2013-03-05,2020-12-31,Closed
+P094183,"Agricultura, pesca e florestas",AX,"Agriculture, Fishing and Forestry",90000000,2013-03-14,2020-01-31,Closed
+P131666,Proteção social,SX,Social Protection,50000000,2013-03-14,2014-06-30,Closed
+P122793,Administração pública,BX,Public Administration,250000000,2013-03-19,2014-01-30,Closed
+P126856,Transportes,TX,Transportation,150000000,2013-03-20,2019-12-31,Closed
+P127035,Energia e extrativas,LX,Energy and Extractives,100000000,2013-03-20,2018-12-31,Closed
+P128867,Transportes,TX,Transportation,100000000,2013-03-20,2020-06-30,Closed
+P121152,Administração pública,BX,Public Administration,40000000,2013-03-26,2020-06-30,Closed
+P122124,Educação,EX,Education,150000000,2013-03-26,2020-06-30,Closed
+P126875,Energia e extrativas,LX,Energy and Extractives,21460000,2013-03-26,2018-12-31,Closed
+P127332,Educação,EX,Education,100000000,2013-03-26,2014-06-30,Closed
+P122178,Setor financeiro,FX,Financial Sector,201000000,2013-03-27,2019-09-30,Closed
+P127822,"Agricultura, pesca e florestas",AX,"Agriculture, Fishing and Forestry",203200000,2013-03-27,2014-03-15,Closed
+P144185,"Indústria, comércio e serviços",YX,"Industry, Trade and Services",100000000,2014-08-26,2015-12-31,Closed
+P131850,Saúde,HX,Health,36240000,2014-08-29,2019-12-31,Closed
+P133018,"Água, saneamento e resíduos",WX,"Water, Sanitation and Waste Management",200000000,2014-09-25,2021-06-30,Closed
+P133069,Administração pública,BX,Public Administration,150000000,2014-09-25,2020-12-31,Closed
+P133116,"Agricultura, pesca e florestas",AX,"Agriculture, Fishing and Forestry",150000000,2014-09-25,2021-06-30,Closed
+P147483,Tecnologia e comunicações,CX,Information and Communications Technologies,30000000,2014-09-25,2020-06-30,Closed
+P125184,"Água, saneamento e resíduos",WX,"Water, Sanitation and Waste Management",474000000,2014-09-30,2024-06-30,Closed
+P133261,"Indústria, comércio e serviços",YX,"Industry, Trade and Services",100000000,2014-09-30,2021-08-31,Closed
+P146883,Proteção social,SX,Social Protection,600000000,2014-09-30,2022-06-30,Closed
+P152018,Administração pública,BX,Public Administration,300000000,2014-10-03,2019-10-31,Closed
+P147185,Educação,EX,Education,350000000,2014-10-24,2018-12-31,Closed
+P147212,Proteção social,SX,Social Protection,350000000,2014-10-24,2021-06-30,Closed
+P149963,"Agricultura, pesca e florestas",AX,"Agriculture, Fishing and Forestry",5000000,2014-10-29,2015-12-31,Closed
+P131965,"Indústria, comércio e serviços",YX,"Industry, Trade and Services",40000000,2014-11-18,2019-11-29,Closed
+P132443,Administração pública,BX,Public Administration,40500000,2014-11-21,2020-06-30,Closed
+P149282,"Agricultura, pesca e florestas",AX,"Agriculture, Fishing and Forestry",9000000,2014-11-21,2022-02-07,Closed
+P133195,Educação,EX,Education,250500000,2014-12-02,2021-12-22,Closed
+P149069,Energia e extrativas,LX,Energy and Extractives,200000000,2014-12-02,2017-05-17,Closed
+P149609,Setor financeiro,FX,Financial Sector,700000000,2014-12-12,2017-06-30,Closed
+P147555,Saúde,HX,Health,220000000,2014-12-18,2024-06-30,Closed
+P143608,Tecnologia e comunicações,CX,Information and Communications Technologies,75000000,2014-12-19,2019-04-15,Closed
+P149697,Transportes,TX,Transportation,250000000,2014-12-19,2022-06-15,Closed
+P146344,Energia e extrativas,LX,Energy and Extractives,130000000,2014-12-22,2022-12-15,Closed
+P133117,Transportes,TX,Transportation,100000000,2014-12-23,2022-06-30,Closed
+P133129,Educação,EX,Education,425000000,2015-01-15,2021-07-31,Closed
+P145617,Administração pública,BX,Public Administration,50000000,2015-01-28,2021-02-28,Closed
+P133017,"Água, saneamento e resíduos",WX,"Water, Sanitation and Waste Management",100000000,2015-02-02,2021-12-31,Closed
+P128869,"Indústria, comércio e serviços",YX,"Industry, Trade and Services",200000000,2015-03-02,2016-03-31,Closed
+P147705,Administração pública,BX,Public Administration,40000000,2015-03-02,2022-02-28,Closed
+P150194,"Agricultura, pesca e florestas",AX,"Agriculture, Fishing and Forestry",1500000,2015-03-26,2016-12-31,Closed
+P150183,"Indústria, comércio e serviços",YX,"Industry, Trade and Services",100000000,2015-03-30,2021-12-31,Closed
+P132621,Transportes,TX,Transportation,150000000,2015-03-31,2022-06-30,Closed
+P145104,Energia e extrativas,LX,Energy and Extractives,200000000,2015-03-31,2023-06-30,Closed
+P133288,Energia e extrativas,LX,Energy and Extractives,200000000,2015-04-07,2023-12-31,Closed
+P145699,Proteção social,SX,Social Protection,400000000,2015-04-10,2023-12-31,Closed
+P143751,Transportes,TX,Transportation,300000000,2015-04-28,2021-06-30,Closed
+P130193,Educação,EX,Education,50000000,2015-04-30,2020-12-31,Closed
+P147758,Saúde,HX,Health,15100000,2015-05-20,2020-09-30,Closed
+P130871,Tecnologia e comunicações,CX,Information and Communications Technologies,75000000,2015-05-22,2022-08-31,Closed
+P149091,"Água, saneamento e resíduos",WX,"Water, Sanitation and Waste Management",65000000,2015-05-22,2024-04-30,Closed
+P149965,Proteção social,SX,Social Protection,130000000,2015-05-27,2021-06-30,Closed
+P126507,Transportes,TX,Transportation,124000000,2015-05-29,2023-12-31,Closed
+P150938,Setor financeiro,FX,Financial Sector,300000000,2015-06-05,2021-03-31,Closed
+P106685,"Agricultura, pesca e florestas",AX,"Agriculture, Fishing and Forestry",52500000,2015-06-11,2022-11-30,Closed
+P147806,Setor financeiro,FX,Financial Sector,20000000,2015-06-17,2016-03-31,Closed
+P128904,Tecnologia e comunicações,CX,Information and Communications Technologies,16000000,2015-06-19,2022-12-31,Closed
+P146334,Transportes,TX,Transportation,200000000,2015-06-23,2024-08-30,Closed
+P151425,Saúde,HX,Health,26400000,2015-06-23,2021-12-31,Closed
+P152822,Energia e extrativas,LX,Energy and Extractives,175000000,2016-05-31,2024-06-30,Closed
+P151442,Proteção social,SX,Social Protection,20000000,2016-06-03,2021-06-30,Closed
+P152394,Saúde,HX,Health,150000000,2016-06-15,2023-09-30,Closed
+P143307,"Indústria, comércio e serviços",YX,"Industry, Trade and Services",150000000,2016-06-21,2024-12-31,Active
+P150576,Proteção social,SX,Social Protection,63000000,2016-06-21,2023-08-25,Closed
+P155350,Administração pública,BX,Public Administration,100000000,2016-06-21,2024-08-28,Closed
+P154255,"Água, saneamento e resíduos",WX,"Water, Sanitation and Waste Management",200000000,2016-06-28,2025-03-01,Active
+P155363,Setor financeiro,FX,Financial Sector,150000000,2016-06-30,2021-12-31,Closed
+P154782,Saúde,HX,Health,216500000,2016-07-12,2023-06-30,Closed
+P155235,Tecnologia e comunicações,CX,Information and Communications Technologies,20100000,2016-08-02,2022-07-31,Closed
+P154819,Administração pública,BX,Public Administration,300000000,2016-09-08,2018-07-31,Closed
+P155118,Setor financeiro,FX,Financial Sector,5000000,2016-09-13,2017-12-31,Closed
+P133829,"Água, saneamento e resíduos",WX,"Water, Sanitation and Waste Management",24500000,2016-09-30,2025-06-30,Active
+P154908,"Agricultura, pesca e florestas",AX,"Agriculture, Fishing and Forestry",100000000,2016-10-27,2023-05-31,Closed
+P155191,Educação,EX,Education,30000000,2016-11-10,2023-01-30,Closed
+P151449,"Indústria, comércio e serviços",YX,"Industry, Trade and Services",30000000,2016-11-22,2023-06-20,Closed
+P155412,"Indústria, comércio e serviços",YX,"Industry, Trade and Services",5000000,2016-11-29,2026-01-15,Active
+P160123,Tecnologia e comunicações,CX,Information and Communications Technologies,20000000,2016-12-01,2017-12-31,Closed
+P160100,"Indústria, comércio e serviços",YX,"Industry, Trade and Services",50000000,2016-12-08,2017-11-30,Closed
+P152860,Educação,EX,Education,50000000,2016-12-09,2021-12-31,Closed
+P158333,Transportes,TX,Transportation,100000000,2016-12-13,2017-12-31,Closed
+P158504,Transportes,TX,Transportation,25000000,2016-12-13,2025-12-31,Active
+P161228,Energia e extrativas,LX,Energy and Extractives,1000000000,2016-12-20,2018-06-30,Closed
+P153892,"Agricultura, pesca e florestas",AX,"Agriculture, Fishing and Forestry",100000000,2016-12-21,2024-06-30,Closed
+P152281,Transportes,TX,Transportation,230000000,2017-01-11,2025-05-31,Active
+P156892,Transportes,TX,Transportation,20000000,2017-01-12,2023-06-30,Closed
+P160446,Educação,EX,Education,160000000,2017-01-30,2025-06-30,Active
+P154784,"Agricultura, pesca e florestas",AX,"Agriculture, Fishing and Forestry",250000000,2017-02-09,2023-11-30,Closed
+P157117,Educação,EX,Education,50000000,2017-02-21,2025-05-29,Active
+P149528,Proteção social,SX,Social Protection,100000000,2017-02-24,2024-12-31,Active
+P159040,Saúde,HX,Health,147000000,2017-03-01,2023-08-31,Closed
+P160359,Transportes,TX,Transportation,96800000,2017-03-06,2023-06-30,Closed
+P150937,Transportes,TX,Transportation,425000000,2017-03-08,2026-04-30,Active
+P155198,Tecnologia e comunicações,CX,Information and Communications Technologies,100000000,2017-03-10,2024-06-30,Closed
+P153603,Setor financeiro,FX,Financial Sector,350000000,2017-05-16,2018-04-30,Closed
+P156165,Proteção social,SX,Social Protection,17000000,2017-05-19,2023-12-31,Closed
+P151324,"Indústria, comércio e serviços",YX,"Industry, Trade and Services",120000000,2017-06-02,2024-04-30,Closed
+P157932,"Indústria, comércio e serviços",YX,"Industry, Trade and Services",100000000,2017-06-14,2021-08-31,Closed
+P160930,"Água, saneamento e resíduos",WX,"Water, Sanitation and Waste Management",30000000,2017-07-06,2025-12-31,Active
+P161989,Administração pública,BX,Public Administration,12000000,2017-08-03,2023-12-15,Closed
+P148537,Tecnologia e comunicações,CX,Information and Communications Technologies,20000000,2017-08-22,2025-04-30,Active
+P161658,Setor financeiro,FX,Financial Sector,155000000,2017-09-28,2024-06-30,Closed
+P162671,Energia e extrativas,LX,Energy and Extractives,125000000,2017-12-01,2019-06-30,Closed
+P154482,"Agricultura, pesca e florestas",AX,"Agriculture, Fishing and Forestry",170000000,2017-12-05,2025-06-30,Active
+P160848,Saúde,HX,Health,80000000,2017-12-12,2023-10-31,Closed
+P149995,"Água, saneamento e resíduos",WX,"Water, Sanitation and Waste Management",200000000,2017-12-13,2026-06-30,Active
+P163283,Energia e extrativas,LX,Energy and Extractives,75000000,2017-12-14,2019-06-30,Closed
+P163057,Administração pública,BX,Public Administration,26000000,2017-12-20,2018-12-31,Closed
+P158146,"Água, saneamento e resíduos",WX,"Water, Sanitation and Waste Management",120000000,2018-01-04,2025-06-30,Active
+P161770,Saúde,HX,Health,50000000,2018-01-19,2024-03-29,Closed
+P162111,Energia e extrativas,LX,Energy and Extractives,20000000,2018-01-24,2018-12-31,Closed
+P146206,"Água, saneamento e resíduos",WX,"Water, Sanitation and Waste Management",140000000,2018-01-25,2024-12-31,Active
+P157097,Administração pública,BX,Public Administration,110000000,2018-01-30,2026-12-31,Active
+P164424,"Agricultura, pesca e florestas",AX,"Agriculture, Fishing and Forestry",34890000,2018-01-30,2025-06-30,Active
+P160819,Proteção social,SX,Social Protection,300000000,2018-01-31,2025-03-31,Active
+P162094,"Água, saneamento e resíduos",WX,"Water, Sanitation and Waste Management",210000000,2018-01-31,2026-05-31,Active
+P163108,Setor financeiro,FX,Financial Sector,300000000,2018-02-06,2025-12-31,Active
+P163015,Setor financeiro,FX,Financial Sector,15000000,2018-02-15,2023-06-30,Closed
+P160408,"Agricultura, pesca e florestas",AX,"Agriculture, Fishing and Forestry",420000000,2018-02-27,2024-06-30,Closed
+P161491,Setor financeiro,FX,Financial Sector,45000000,2018-02-28,2022-12-30,Closed
+P160395,Energia e extrativas,LX,Energy and Extractives,375000000,2018-03-01,2026-07-07,Active
+P161973,Energia e extrativas,LX,Energy and Extractives,10000000,2018-03-12,2025-12-30,Active
+P157836,"Agricultura, pesca e florestas",AX,"Agriculture, Fishing and Forestry",48000000,2018-03-13,2024-06-30,Closed
+P157054,Transportes,TX,Transportation,210000000,2018-03-14,2023-09-15,Closed
+P157575,Saúde,HX,Health,80000000,2018-03-15,2025-06-30,Active
+P160224,Transportes,TX,Transportation,225200000,2018-03-15,2023-12-31,Closed
+P163531,"Agricultura, pesca e florestas",AX,"Agriculture, Fishing and Forestry",50000000,2018-03-15,2024-03-15,Closed
+P164452,Saúde,HX,Health,60000000,2018-03-15,2025-02-28,Active
+P151909,Transportes,TX,Transportation,27800000,2018-03-16,2024-06-30,Closed
+P163563,Energia e extrativas,LX,Energy and Extractives,20000000,2018-03-16,2024-03-22,Closed
+P156837,Setor financeiro,FX,Financial Sector,50000000,2018-03-20,2023-04-30,Closed
+P160230,Tecnologia e comunicações,CX,Information and Communications Technologies,50000000,2018-03-20,2025-07-31,Active
+P157683,Educação,EX,Education,300000000,2019-06-20,2026-12-31,Active
+P160005,Tecnologia e comunicações,CX,Information and Communications Technologies,310000000,2019-06-25,2026-12-31,Active
+P163562,"Indústria, comércio e serviços",YX,"Industry, Trade and Services",70000000,2019-06-27,2025-06-30,Active
+P169907,Transportes,TX,Transportation,250000000,2019-06-27,2021-06-30,Closed
+P161923,Transportes,TX,Transportation,15000000,2019-07-01,2025-05-15,Active
+P162599,Tecnologia e comunicações,CX,Information and Communications Technologies,100000000,2019-07-01,2025-06-30,Active
+P164932,Educação,EX,Education,47000000,2019-07-02,2024-12-31,Active
+P166187,"Indústria, comércio e serviços",YX,"Industry, Trade and Services",23000000,2019-07-09,2026-12-31,Active
+P163610,"Água, saneamento e resíduos",WX,"Water, Sanitation and Waste Management",500000000,2019-07-16,2027-07-30,Active
+P166564,Energia e extrativas,LX,Energy and Extractives,500000000,2019-07-16,2020-12-01,Closed
+P171346,Proteção social,SX,Social Protection,65000000,2019-08-08,2025-12-31,Active
+P169040,Energia e extrativas,LX,Energy and Extractives,125000000,2019-08-29,2021-06-30,Closed
+P170329,Proteção social,SX,Social Protection,150000000,2019-09-05,2026-02-27,Active
+P162042,Saúde,HX,Health,140000000,2019-09-26,2024-12-31,Active
+P163533,"Agricultura, pesca e florestas",AX,"Agriculture, Fishing and Forestry",165000000,2019-09-30,2025-12-31,Active
+P162762,Energia e extrativas,LX,Energy and Extractives,150000000,2019-11-05,2025-12-31,Active
+P160594,Proteção social,SX,Social Protection,10000000,2019-11-14,2021-03-31,Closed
+P164382,Saúde,HX,Health,9300000,2019-12-05,2027-12-31,Active
+P168580,Setor financeiro,FX,Financial Sector,275000000,2019-12-11,2023-06-15,Closed
+P167941,Administração pública,BX,Public Administration,50000000,2019-12-12,2023-12-31,Closed
+P169830,Saúde,HX,Health,350000000,2019-12-12,2020-12-31,Closed
+P162938,"Água, saneamento e resíduos",WX,"Water, Sanitation and Waste Management",15000000,2019-12-13,2027-06-30,Active
+P168310,"Agricultura, pesca e florestas",AX,"Agriculture, Fishing and Forestry",210000000,2019-12-17,2027-03-31,Active
+P170366,Administração pública,BX,Public Administration,180000000,2019-12-18,2021-06-17,Closed
+P166936,Energia e extrativas,LX,Energy and Extractives,40000000,2020-01-30,2027-01-31,Active
+P168122,Administração pública,BX,Public Administration,4400000,2020-02-11,2025-12-31,Active
+P171377,Tecnologia e comunicações,CX,Information and Communications Technologies,2000000,2020-02-11,2026-12-31,Active
+P163353,Transportes,TX,Transportation,280000000,2020-02-18,2026-06-30,Active
+P167156,Saúde,HX,Health,650000000,2020-02-18,2025-12-31,Active
+P163957,Administração pública,BX,Public Administration,16500000,2020-02-27,2026-06-30,Active
+P170728,"Agricultura, pesca e florestas",AX,"Agriculture, Fishing and Forestry",400000000,2020-02-27,2021-12-31,Closed
+P159292,Educação,EX,Education,35000000,2020-03-03,2025-06-30,Active
+P161477,"Água, saneamento e resíduos",WX,"Water, Sanitation and Waste Management",125000000,2020-03-05,2026-06-30,Active
+P167790,Educação,EX,Education,39400000,2020-03-05,2025-12-31,Active
+P171125,Administração pública,BX,Public Administration,45000000,2020-03-10,2026-06-30,Active
+P166165,Saúde,HX,Health,23000000,2020-03-12,2024-06-30,Closed
+P168218,Energia e extrativas,LX,Energy and Extractives,40000000,2020-03-17,2021-09-30,Closed
+P169079,Tecnologia e comunicações,CX,Information and Communications Technologies,500000000,2020-03-19,2021-02-26,Closed
+P169505,"Indústria, comércio e serviços",YX,"Industry, Trade and Services",200000000,2020-03-19,2023-06-30,Closed
+P170223,Proteção social,SX,Social Protection,70000000,2020-03-19,2021-03-31,Closed
+P158372,"Agricultura, pesca e florestas",AX,"Agriculture, Fishing and Forestry",500000000,2020-03-20,2026-06-30,Active
+P161432,"Água, saneamento e resíduos",WX,"Water, Sanitation and Waste Management",170000000,2020-03-20,2027-04-30,Active
+P170669,"Indústria, comércio e serviços",YX,"Industry, Trade and Services",163100000,2020-03-20,2027-02-28,Active
+P170940,Setor financeiro,FX,Financial Sector,300000000,2020-03-20,2021-04-30,Closed
+P169913,Setor financeiro,FX,Financial Sector,49600000,2020-03-26,2021-03-31,Closed
+P167350,Transportes,TX,Transportation,500000000,2020-03-27,2025-03-18,Active
+P170542,Educação,EX,Education,50000000,2020-03-31,2025-09-30,Active
+P171766,Proteção social,SX,Social Protection,347350000,2020-03-31,2025-11-30,Active
+P173977,Tecnologia e comunicações,CX,Information and Communications Technologies,10000000,2021-05-28,2026-11-30,Active
+P175894,Administração pública,BX,Public Administration,265000000,2021-06-09,2027-06-30,Active
+P173232,Setor financeiro,FX,Financial Sector,400000000,2021-06-10,2022-06-30,Closed
+P172422,"Agricultura, pesca e florestas",AX,"Agriculture, Fishing and Forestry",80000000,2021-06-15,2026-07-24,Active
+P173982,Setor financeiro,FX,Financial Sector,150000000,2021-06-16,2022-05-31,Closed
+P173978,Educação,EX,Education,250000000,2021-06-17,2026-12-31,Active
+P169071,"Água, saneamento e resíduos",WX,"Water, Sanitation and Waste Management",442400000,2021-06-18,2028-06-30,Active
+P174007,Transportes,TX,Transportation,100000000,2021-06-23,2026-12-31,Active
+P171683,Tecnologia e comunicações,CX,Information and Communications Technologies,380000000,2021-06-25,2028-01-31,Active
+P172031,Saúde,HX,Health,75000000,2021-06-28,2025-05-30,Active
+P176480,Saúde,HX,Health,60000000,2021-06-28,2025-07-31,Active
+P171216,"Água, saneamento e resíduos",WX,"Water, Sanitation and Waste Management",100000000,2021-06-29,2023-03-30,Closed
+P176114,Energia e extrativas,LX,Energy and Extractives,177000000,2021-06-30,2026-12-31,Active
+P176630,Proteção social,SX,Social Protection,150000000,2021-07-29,2025-05-30,Active
+P169669,"Agricultura, pesca e florestas",AX,"Agriculture, Fishing and Forestry",25000000,2021-09-02,2026-09-30,Active
+P174812,Energia e extrativas,LX,Energy and Extractives,70000000,2021-09-09,2026-11-30,Active
+P173065,Proteção social,SX,Social Protection,150000000,2021-10-26,2026-12-31,Active
+P173070,Transportes,TX,Transportation,40000000,2021-11-24,2028-12-31,Active
+P174754,"Indústria, comércio e serviços",YX,"Industry, Trade and Services",30000000,2021-12-06,2022-12-31,Closed
+P170131,Energia e extrativas,LX,Energy and Extractives,291300000,2021-12-08,2027-03-31,Active
+P174434,Educação,EX,Education,15000000,2021-12-10,2027-09-30,Active
+P176420,Administração pública,BX,Public Administration,35000000,2021-12-16,2022-12-23,Closed
+P175266,"Indústria, comércio e serviços",YX,"Industry, Trade and Services",100000000,2021-12-17,2026-12-31,Active
+P175298,Proteção social,SX,Social Protection,100000000,2021-12-21,2026-12-31,Active
+P179981,"Água, saneamento e resíduos",WX,"Water, Sanitation and Waste Management",500000000,2022-12-19,2027-12-31,Active
+P170435,Saúde,HX,Health,250000000,2022-12-20,2027-12-31,Active
+P175834,Proteção social,SX,Social Protection,250000000,2022-12-20,2027-12-31,Active
+P176776,Energia e extrativas,LX,Energy and Extractives,300000000,2022-12-20,2028-03-31,Active
+P177800,Educação,EX,Education,350000000,2022-12-20,2028-05-31,Active
+P178156,Setor financeiro,FX,Financial Sector,500000000,2022-12-20,2023-12-31,Closed
+P178209,Administração pública,BX,Public Administration,25000000,2022-12-20,2024-03-15,Closed
+P179019,Proteção social,SX,Social Protection,274000000,2022-12-20,2023-10-31,Closed
+P179267,Energia e extrativas,LX,Energy and Extractives,311000000,2022-12-20,2027-06-30,Active
+P180245,Saúde,HX,Health,103500000,2022-12-20,2026-12-23,Active
+P176772,Setor financeiro,FX,Financial Sector,15000000,2022-12-21,2027-12-31,Active
+P178040,Administração pública,BX,Public Administration,250000000,2022-12-21,2027-04-30,Active
+P179466,Proteção social,SX,Social Protection,250000000,2022-12-21,2027-03-31,Active
+P180231,Saúde,HX,Health,100000000,2022-12-21,2024-12-31,Active
+P173296,"Indústria, comércio e serviços",YX,"Industry, Trade and Services",350000000,2022-12-22,2028-12-31,Active
+P178113,Educação,EX,Education,200000000,2022-12-22,2023-06-30,Closed
+P178157,Educação,EX,Education,50000000,2022-12-22,2029-01-31,Active
+P178888,Administração pública,BX,Public Administration,500000000,2022-12-22,2028-04-30,Active
+P179291,Proteção social,SX,Social Protection,30000000,2022-12-22,2027-06-30,Active
+P179665,Proteção social,SX,Social Protection,500000000,2022-12-22,2026-12-31,Active
+P173620,Transportes,TX,Transportation,15000000,2022-12-23,2028-04-30,Active
+P177930,Administração pública,BX,Public Administration,50000000,2023-01-12,2024-06-30,Closed
+P177475,Educação,EX,Education,50000000,2023-02-23,2029-06-29,Active
+P174322,Energia e extrativas,LX,Energy and Extractives,12000000,2023-03-07,2025-07-01,Active
+P173391,"Agricultura, pesca e florestas",AX,"Agriculture, Fishing and Forestry",200000000,2023-03-23,2028-03-31,Active
+P178954,"Água, saneamento e resíduos",WX,"Water, Sanitation and Waste Management",145000000,2023-03-23,2029-03-31,Active
+P176278,Administração pública,BX,Public Administration,100000000,2023-03-24,2024-03-29,Closed
+P178684,Educação,EX,Education,400000000,2023-03-28,2028-12-29,Active
+P176902,"Água, saneamento e resíduos",WX,"Water, Sanitation and Waste Management",100000000,2023-03-29,2029-03-30,Active
+P177062,Administração pública,BX,Public Administration,300000000,2023-03-30,2029-05-31,Active
+P178598,"Agricultura, pesca e florestas",AX,"Agriculture, Fishing and Forestry",150000000,2023-05-08,2029-12-31,Active
+P179286,Setor financeiro,FX,Financial Sector,15000000,2023-05-12,2028-06-30,Active
+P176181,Tecnologia e comunicações,CX,Information and Communications Technologies,172000000,2023-05-18,2028-05-31,Active
+P180171,Proteção social,SX,Social Protection,382400000,2023-05-24,2028-12-29,Active
+P178035,Setor financeiro,FX,Financial Sector,300000000,2023-05-31,2029-12-31,Active
+P180117,Transportes,TX,Transportation,50000000,2023-06-01,2028-06-30,Active
+P180288,Energia e extrativas,LX,Energy and Extractives,100000000,2023-06-08,2024-06-30,Closed
+P181079,Transportes,TX,Transportation,150000000,2023-06-09,2028-06-30,Active
+P177917,Educação,EX,Education,255500000,2023-06-23,2028-12-29,Active
+P180060,Tecnologia e comunicações,CX,Information and Communications Technologies,200000000,2023-06-23,2029-12-14,Active
+P180491,Saúde,HX,Health,600000000,2023-06-26,2028-08-31,Active
+P179595,Saúde,HX,Health,300000000,2023-06-27,2026-12-31,Active
+P179808,"Indústria, comércio e serviços",YX,"Industry, Trade and Services",500000000,2023-06-28,2024-10-31,Closed
+P180379,"Indústria, comércio e serviços",YX,"Industry, Trade and Services",600000000,2023-06-29,2029-06-30,Active
+P181023,Proteção social,SX,Social Protection,1500000000,2023-06-29,2024-06-30,Closed
