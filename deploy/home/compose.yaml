@@ -1,0 +1,25 @@
+services:
+  api:
+    image: "${GPF_HOME_IMAGE:?Informe a imagem do GPF}"
+    ports:
+      - "127.0.0.1:${GPF_HOME_PORT:?Informe a porta local}:8000"
+    user: "10001:10001"
+    read_only: true
+    cap_drop: [ALL]
+    security_opt: ["no-new-privileges:true"]
+    tmpfs: ["/tmp:size=32m,mode=1777"]
+    mem_limit: 384m
+    cpus: 1.0
+    pids_limit: 128
+    restart: unless-stopped
+    logging:
+      driver: json-file
+      options:
+        max-size: "10m"
+        max-file: "3"
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8000/health', timeout=2).close()"]
+      interval: 5s
+      timeout: 3s
+      start_period: 10s
+      retries: 6

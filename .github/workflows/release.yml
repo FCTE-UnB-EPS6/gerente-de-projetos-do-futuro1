@@ -13,7 +13,11 @@ permissions:
 jobs:
   publicar-imagem:
     name: Publicar imagem no GHCR
-    if: github.event.workflow_run.conclusion == 'success' && github.event.workflow_run.event == 'push'
+    if: >-
+      github.event.workflow_run.conclusion == 'success' &&
+      github.event.workflow_run.event == 'push' &&
+      github.event.workflow_run.head_branch == 'main' &&
+      github.event.workflow_run.head_repository.full_name == github.repository
     runs-on: ubuntu-latest
     timeout-minutes: 15
     permissions:
@@ -26,13 +30,32 @@ jobs:
       - uses: actions/checkout@v7
         with:
           ref: ${{ github.event.workflow_run.head_sha }}
-      - name: Login no GHCR
-        run: echo "${{ secrets.GITHUB_TOKEN }}" | docker login ghcr.io -u "${{ github.actor }}" --password-stdin
-      - name: Build e push (tags sha e latest)
+          persist-credentials: false
+      - name: Preparar a referência da imagem
+        run: echo "IMAGE_REF=${IMAGE,,}:$SHA" >> "$GITHUB_ENV"
+      - name: Construir o artefato que será publicado
         run: |
-          IMAGE_LC="${IMAGE,,}"
-          docker build -t "$IMAGE_LC:$SHA" -t "$IMAGE_LC:latest" \
-            --label org.opencontainers.image.source="https://github.com/${{ github.repository }}" \
-            --label org.opencontainers.image.revision="$SHA" .
-          docker push "$IMAGE_LC:$SHA"
-          docker push "$IMAGE_LC:latest"
+          docker build -t "$IMAGE_REF" \
+            --label "org.opencontainers.image.source=https://github.com/$GITHUB_REPOSITORY" \
+            --label "org.opencontainers.image.revision=$SHA" .
+      - name: Verificar a imagem exata antes da publicação
+        run: |
+          docker run --rm -v /var/run/docker.sock:/var/run/docker.sock \
+            aquasec/trivy:0.58.1 image --severity CRITICAL,HIGH --ignore-unfixed \
+            --exit-code 1 --no-progress "$IMAGE_REF"
+      - name: Login no GHCR
+        env:
+          GHCR_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: printf '%s' "$GHCR_TOKEN" | docker login ghcr.io -u "$GITHUB_ACTOR" --password-stdin
+      - name: Publicar e registrar o digest
+        run: |
+          set -o pipefail
+          result="$(mktemp)"
+          docker push "$IMAGE_REF" | tee "$result"
+          digest="$(sed -nE 's/^.*digest: (sha256:[0-9a-f]{64}) size: [0-9]+.*$/\1/p' "$result")"
+          [[ "$digest" =~ ^sha256:[0-9a-f]{64}$ ]]
+          image="${IMAGE_REF%:*}"
+          docker tag "$IMAGE_REF" "$image:latest"
+          docker push "$image:latest"
+          printf 'Commit: `%s`\n\nImagem para homologação e produção: `%s@%s`\n' \
+            "$SHA" "$image" "$digest" >> "$GITHUB_STEP_SUMMARY"

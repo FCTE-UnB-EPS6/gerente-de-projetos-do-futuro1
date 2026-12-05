@@ -81,6 +81,8 @@ Mais detalhes em [CONTRIBUTING.md](CONTRIBUTING.md). Para vulnerabilidades, veja
 O piloto de recomendação de riscos usa `POST /risks/recommend`. Veja
 [o ADR com o exemplo e os limites](docs/adr/0005-entrega-seletiva-de-propostas-de-risco.md).
 
+Veja o [manual de operação doméstica](docs/operacao-gpf-domestico.md) para CI/CD, homologação, promoção e reversão.
+
 ## Licença
 
 [MIT](LICENSE)
