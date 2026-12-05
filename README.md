@@ -78,6 +78,9 @@ Mais detalhes em [CONTRIBUTING.md](CONTRIBUTING.md). Para vulnerabilidades, veja
 - [Mapeamento PMBOK 8 · PRINCE2 7 · PM4R](docs/referenciais.md)
 - [Decisões de arquitetura (ADRs)](docs/adr/)
 
+O piloto de recomendação de riscos usa `POST /risks/recommend`. Veja
+[o ADR com o exemplo e os limites](docs/adr/0005-entrega-seletiva-de-propostas-de-risco.md).
+
 ## Licença
 
 [MIT](LICENSE)

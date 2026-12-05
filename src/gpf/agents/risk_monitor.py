@@ -7,7 +7,7 @@ from __future__ import annotations
 
 from gpf.agents.base import Agent, AgentProposal
 from gpf.domain.project import Project
-from gpf.domain.risk import RiskLevel
+from gpf.domain.risk import Risk, RiskLevel
 
 
 class RiskMonitorAgent(Agent):
@@ -16,14 +16,9 @@ class RiskMonitorAgent(Agent):
     def analyze(self, project: Project) -> list[AgentProposal]:
         proposals: list[AgentProposal] = []
         for risk in project.risks.above(RiskLevel.HIGH):
-            if not risk.response:
-                proposals.append(
-                    AgentProposal(
-                        agent=self.name,
-                        summary=f"Definir resposta para o risco {risk.code} ({risk.level})",
-                        rationale=f"Score {risk.score} sem plano de resposta. Responsável: {risk.owner}.",
-                    )
-                )
+            proposal = self.propose_risk_response(risk)
+            if proposal is not None:
+                proposals.append(proposal)
         for stage in project.stages_in_exception:
             proposals.append(
                 AgentProposal(
@@ -36,3 +31,12 @@ class RiskMonitorAgent(Agent):
                 )
             )
         return proposals
+
+    def propose_risk_response(self, risk: Risk) -> AgentProposal | None:
+        if risk.level not in (RiskLevel.HIGH, RiskLevel.CRITICAL) or risk.response.strip():
+            return None
+        return AgentProposal(
+            agent=self.name,
+            summary=f"Definir resposta para o risco {risk.code} ({risk.level})",
+            rationale=f"Score {risk.score} sem plano de resposta. Responsável: {risk.owner}.",
+        )
