@@ -1,0 +1,204 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#142c28">
+  <title>Saúde dos projetos · GPF</title>
+  <link rel="stylesheet" href="/assets/gpf.css">
+  <link rel="stylesheet" href="/assets/insights.css">
+  <script type="module" src="/assets/insights.js"></script>
+</head>
+<body class="insights">
+  <a class="skip" href="#conteudo">Ir para o conteúdo</a>
+  <div class="shell">
+    <aside class="sidebar">
+      <a class="brand" href="/"><span class="brand-icon" aria-hidden="true">G</span><span>GPF<small>Gerente de Projetos do Futuro</small></span></a>
+      <nav aria-label="Navegação principal">
+        <p class="nav-caption">ÁREA DE TRABALHO</p>
+        <a href="/"><span aria-hidden="true">01</span> Visão geral</a>
+        <a href="/#avaliar"><span aria-hidden="true">02</span> Avaliar risco</a>
+        <a href="/#recomendar"><span aria-hidden="true">03</span> Recomendar resposta</a>
+        <a href="/saude" aria-current="page"><span aria-hidden="true">04</span> Saúde dos projetos</a>
+      </nav>
+      <div class="side-footer">
+        <a href="/docs">Documentação da API <span aria-hidden="true">↗</span></a>
+        <small>FCTE / UnB · EPS6</small>
+      </div>
+    </aside>
+    <main id="conteudo" tabindex="-1">
+      <div class="lab-top">
+        <ol aria-label="Localização"><li><a href="/">GPF</a></li><li aria-current="page">Laboratório</li></ol>
+        <span class="lab-badge"><span aria-hidden="true"></span> Ambiente experimental</span>
+      </div>
+      <header class="lab-hero">
+        <div class="lab-intro">
+          <p class="hero-kicker">LABORATÓRIO DE DESEMPENHO <span aria-hidden="true">/</span> 01</p>
+          <h1>Saúde dos projetos</h1>
+          <p>O que muda quando custo, cronograma e qualidade saem da trajetória esperada? Compare os setores, confronte modelos e simule um novo cenário.</p>
+          <div class="hero-actions">
+            <a class="button lab-primary" href="#simulador">Experimentar cenário <span aria-hidden="true">↓</span></a>
+            <a class="button lab-ghost" href="/insights/dataset.csv" download>Baixar base CSV <span aria-hidden="true">↧</span></a>
+          </div>
+        </div>
+        <svg class="hero-plot" viewBox="0 0 280 170" aria-hidden="true">
+          <path class="plot-grid" d="M5 37H275 M5 80H275 M5 123H275 M53 12V152 M109 12V152 M164 12V152 M220 12V152"/>
+          <path class="plot-trace cost" d="M5 108L53 97L109 103L164 66L220 78L275 31"/>
+          <path class="plot-trace schedule" d="M5 145L53 128L109 140L164 103L220 108L275 68"/>
+          <path class="plot-trace quality" d="M5 132L53 143L109 112L164 126L220 91L275 95"/>
+          <circle class="plot-marker cost" cx="275" cy="31" r="5"/>
+          <circle class="plot-marker schedule" cx="275" cy="68" r="5"/>
+          <circle class="plot-marker quality" cx="275" cy="95" r="5"/>
+        </svg>
+      </header>
+
+      <aside class="lab-notice" aria-label="Limites de uso do laboratório">
+        <strong>Simulação, não avaliação real.</strong>
+        <span>Os cenários usam projetos públicos como âncoras, mas sinais operacionais e desfechos são simulados. As métricas não validam o uso em projetos reais. Nenhuma estimativa altera registros ou dispara ações.</span>
+      </aside>
+      <noscript><p>Ative o JavaScript para consultar os gráficos e simular um cenário. Você ainda pode baixar o CSV.</p></noscript>
+      <div class="service-strip">
+        <p id="summary-status" role="status">Carregando dados e métricas…</p>
+        <button id="reload-summary" class="text-button" type="button" hidden>Tentar novamente</button>
+      </div>
+
+      <section aria-labelledby="data-title" class="lab-section" id="visao">
+        <div class="section-lead">
+          <p class="eyebrow">01 / Base e recorte</p>
+          <h2 id="data-title">De onde vêm os sinais</h2>
+          <p>Os dados públicos ajudam a definir a escala e o contexto. A trajetória de cada caso é gerada para o experimento.</p>
+        </div>
+        <dl class="lab-stat-grid">
+          <div class="lab-stat"><dt>Cenários semissintéticos</dt><dd id="dataset-rows">—</dd></div>
+          <div class="lab-stat"><dt>Projetos públicos de referência</dt><dd id="dataset-anchors">—</dd></div>
+          <div class="lab-stat"><dt>Cenários reservados para teste</dt><dd id="dataset-test">—</dd></div>
+        </dl>
+        <details class="lab-detail">
+          <summary>Fonte, partições e definição de saúde</summary>
+          <dl id="dataset-method" class="method-grid">
+            <div><dt>Fonte pública</dt><dd id="dataset-source">—</dd></div>
+            <div><dt>Reprodutibilidade</dt><dd id="dataset-seed">—</dd></div>
+            <div><dt>Treinamento</dt><dd id="dataset-train">—</dd></div>
+            <div><dt>Validação</dt><dd id="dataset-validation">—</dd></div>
+            <div><dt>Teste reservado</dt><dd id="dataset-period">—</dd></div>
+          </dl>
+          <p id="dataset-target">Carregando os limites da definição experimental…</p>
+        </details>
+      </section>
+
+      <section aria-labelledby="portfolio-title" class="lab-section" id="setores">
+        <div class="section-lead">
+          <p class="eyebrow">02 / Custos · Cronograma · Qualidade</p>
+          <h2 id="portfolio-title">Onde aparecem os desvios?</h2>
+          <p>Compare a frequência de estouro de custo, atraso e defeitos no teste reservado. Os três eventos podem ocorrer no mesmo cenário.</p>
+        </div>
+        <div id="portfolio-overview" class="portfolio-overview" aria-label="Resumo dos desvios" hidden></div>
+        <div class="lab-panel">
+          <div class="filter-row">
+            <label for="segment-filter">Setor<select id="segment-filter" disabled><option value="">Todos os setores</option></select></label>
+            <label for="segment-sort">Ordenar por<select id="segment-sort" disabled>
+              <option value="unhealthy_rate">Sinal de atenção</option>
+              <option value="cost_rate">Estouro de custo</option>
+              <option value="schedule_rate">Atraso</option>
+              <option value="quality_rate">Defeitos finais</option>
+              <option value="count">Tamanho da amostra</option>
+              <option value="sector">Nome do setor</option>
+            </select></label>
+            <p id="segment-count" role="status"></p>
+          </div>
+          <div class="table-scroll" tabindex="0" role="region" aria-label="Tabela de resultados por setor">
+            <table class="data-table">
+              <caption>Frequência de desvios simulados por setor no conjunto de teste</caption>
+              <thead><tr><th scope="col">Setor</th><th scope="col">Cenários</th><th scope="col">Custo</th><th scope="col">Prazo</th><th scope="col">Qualidade</th><th scope="col">Qualquer desvio</th></tr></thead>
+              <tbody id="segments-body"><tr><td colspan="6">Aguardando dados…</td></tr></tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+      <section aria-labelledby="models-title" class="lab-section" id="modelos">
+        <div class="section-lead">
+          <p class="eyebrow">03 / Teste de machine learning</p>
+          <h2 id="models-title">Qual modelo separa melhor?</h2>
+          <p>Compare algoritmos com a regra de referência no mesmo conjunto de teste. A acurácia balanceada dá o mesmo peso a cenários com e sem desvio.</p>
+        </div>
+        <div class="lab-panel">
+          <p id="model-insight" class="model-insight" hidden></p>
+          <div class="table-scroll" tabindex="0" role="region" aria-label="Tabela de desempenho dos modelos">
+            <table class="data-table model-table">
+              <caption>Resultados fora do treino e da validação</caption>
+              <thead><tr><th scope="col">Modelo</th><th scope="col" title="Separação entre casos positivos e negativos, em diversos limiares">ROC AUC</th><th scope="col">Acurácia balanceada</th><th scope="col">Precisão</th><th scope="col">Sensibilidade</th><th scope="col">F1</th><th scope="col" title="Erro quadrático médio da probabilidade, menor é melhor">Brier</th></tr></thead>
+              <tbody id="models-body"><tr><td colspan="7">Aguardando métricas…</td></tr></tbody>
+            </table>
+          </div>
+          <details class="lab-detail inner-detail">
+            <summary>Erros de classificação e calibração</summary>
+            <p class="detail-note">Um falso positivo sinaliza um cenário que terminou sem desvio. Um falso negativo deixa passar um cenário com desvio. Na calibração, compare probabilidade média prevista e frequência realmente observada no teste simulado.</p>
+            <div class="table-scroll" tabindex="0" role="region" aria-label="Matriz de confusão por modelo">
+              <table class="data-table">
+                <caption>Classificação nos limiares publicados</caption>
+                <thead><tr><th scope="col">Modelo</th><th scope="col">Limiar</th><th scope="col">VP</th><th scope="col">VN</th><th scope="col">FP</th><th scope="col">FN</th></tr></thead>
+                <tbody id="confusion-body"><tr><td colspan="6">Aguardando métricas…</td></tr></tbody>
+              </table>
+            </div>
+            <div class="table-scroll" tabindex="0" role="region" aria-label="Tabela de calibração">
+              <table class="data-table">
+                <caption>Calibração do modelo usado no simulador</caption>
+                <thead><tr><th scope="col">Cenários</th><th scope="col">Risco médio previsto</th><th scope="col">Frequência observada</th></tr></thead>
+                <tbody id="calibration-body"><tr><td colspan="3">Aguardando dados…</td></tr></tbody>
+              </table>
+            </div>
+          </details>
+        </div>
+      </section>
+
+      <section aria-labelledby="sim-title" class="lab-section" id="simulador">
+        <div class="section-lead">
+          <p class="eyebrow">04 / Experimente</p>
+          <h2 id="sim-title">Mude o cenário, veja o que pesa</h2>
+          <p>Altere os sinais de um ponto de acompanhamento e veja como o modelo responde. As contribuições explicam esta estimativa, não relações de causa e efeito.</p>
+        </div>
+        <div class="lab-work-grid">
+          <form class="lab-panel lab-form" id="scenario-form">
+            <fieldset id="scenario-fields" disabled>
+              <legend>Dados no ponto de acompanhamento</legend>
+              <div class="preset-row" aria-label="Preencher cenário">
+                <button type="button" class="lab-preset" id="preset-base">Cenário-base</button>
+                <button type="button" class="lab-preset" id="preset-pressure">Pressão em três frentes</button>
+              </div>
+              <div class="form-grid">
+                <label>Orçamento (US$)<input name="budget_usd" type="number" min="10000" max="10000000000" step="any" required></label>
+                <label>Duração planejada (meses)<input name="planned_months" type="number" min="1" max="240" step="any" required></label>
+                <label>Avanço previsto no ponto (%)<input name="checkpoint_pct" type="number" min="20" max="80" step="any" required></label>
+                <label>Desvio de custo (%)<input name="cost_variance_pct" type="number" min="-60" max="150" step="any" required><small>Positivo significa acima do plano.</small></label>
+                <label>Atraso acumulado (%)<input name="schedule_delay_pct" type="number" min="-60" max="150" step="any" required><small>Positivo significa atrás do plano.</small></label>
+                <label>Taxa atual de defeitos (%)<input name="defect_rate_pct" type="number" min="0" max="100" step="any" required></label>
+                <label>Retrabalho (%)<input name="rework_pct" type="number" min="0" max="100" step="any" required></label>
+              </div>
+              <button class="button primary" id="scenario-submit" type="submit">Estimar no modelo <span aria-hidden="true">→</span></button>
+            </fieldset>
+          </form>
+          <div class="lab-panel lab-forecast">
+            <p class="eyebrow">Saída experimental</p>
+            <h3>Chance de terminar com desvio</h3>
+            <p id="prediction-status" role="status" aria-live="polite">Escolha um cenário e execute a estimativa.</p>
+            <div id="prediction-output" hidden>
+              <div class="probability-card">
+                <p id="prediction-probability" class="forecast-number"></p>
+                <meter id="prediction-meter" min="0" max="1" value="0" aria-label="Probabilidade prevista"></meter>
+                <p id="prediction-threshold"></p>
+              </div>
+              <h4>Sinais neste cenário</h4>
+              <ul id="prediction-contributions" class="contributions"></ul>
+              <p class="detail-note">Valores positivos elevam a estimativa; negativos a reduzem. São contribuições na escala interna do modelo, não pontos percentuais.</p>
+              <ul id="prediction-warnings" class="warnings"></ul>
+              <p id="prediction-comparison" class="comparison-note" hidden></p>
+            </div>
+          </div>
+        </div>
+      </section>
+      <footer class="lab-footer"><a href="/">← Voltar ao GPF</a><span>Laboratório · FCTE / UnB</span></footer>
+    </main>
+  </div>
+</body>
+</html>

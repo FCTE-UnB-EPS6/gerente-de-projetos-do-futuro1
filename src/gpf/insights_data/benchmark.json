@@ -1,0 +1,393 @@
+{
+  "summary": {
+    "dataset": {
+      "rows": 50000,
+      "anchors": 463,
+      "source_name": "Banco Mundial · Projects & Operations",
+      "source_url": "https://datacatalog.worldbank.org/search/dataset/0037800/world-bank-projects-operations",
+      "seed": 20261205,
+      "split": {
+        "train": 29592,
+        "validation": 10368,
+        "test": 10040,
+        "train_through": 2015,
+        "validation_through": 2019,
+        "test_from": 2020,
+        "train_groups": 274,
+        "validation_groups": 96,
+        "test_groups": 93
+      },
+      "thresholds": {
+        "cost_overrun_pct": 10,
+        "schedule_overrun_pct": 15,
+        "final_defect_rate_pct": 8
+      }
+    },
+    "metrics": [
+      {
+        "id": "logistic",
+        "label": "Regressão logística",
+        "auc": 0.87272,
+        "balanced_accuracy": 0.78397,
+        "precision": 0.78808,
+        "recall": 0.75308,
+        "f1": 0.77018,
+        "brier": 0.14575,
+        "threshold": 0.5,
+        "confusion": {
+          "tp": 3611,
+          "tn": 4274,
+          "fp": 971,
+          "fn": 1184
+        }
+      },
+      {
+        "id": "tree",
+        "label": "Árvore de decisão",
+        "auc": 0.84684,
+        "balanced_accuracy": 0.77376,
+        "precision": 0.77033,
+        "recall": 0.75266,
+        "f1": 0.76139,
+        "brier": 0.157,
+        "threshold": 0.5,
+        "confusion": {
+          "tp": 3609,
+          "tn": 4169,
+          "fp": 1076,
+          "fn": 1186
+        }
+      },
+      {
+        "id": "rule",
+        "label": "Regra de referência",
+        "auc": 0.81547,
+        "balanced_accuracy": 0.7486,
+        "precision": 0.68596,
+        "recall": 0.85506,
+        "f1": 0.76123,
+        "brier": null,
+        "threshold": 0.3,
+        "confusion": {
+          "tp": 4100,
+          "tn": 3368,
+          "fp": 1877,
+          "fn": 695
+        }
+      }
+    ],
+    "segments": [
+      {
+        "sector": "Administração pública",
+        "count": 1188,
+        "unhealthy_rate": 0.45875,
+        "cost_rate": 0.29882,
+        "schedule_rate": 0.25084,
+        "quality_rate": 0.20623
+      },
+      {
+        "sector": "Agricultura, pesca e florestas",
+        "count": 648,
+        "unhealthy_rate": 0.49537,
+        "cost_rate": 0.32407,
+        "schedule_rate": 0.29475,
+        "quality_rate": 0.22377
+      },
+      {
+        "sector": "Educação",
+        "count": 1188,
+        "unhealthy_rate": 0.48737,
+        "cost_rate": 0.31902,
+        "schedule_rate": 0.26094,
+        "quality_rate": 0.2399
+      },
+      {
+        "sector": "Energia e extrativas",
+        "count": 972,
+        "unhealthy_rate": 0.48457,
+        "cost_rate": 0.3323,
+        "schedule_rate": 0.25206,
+        "quality_rate": 0.22634
+      },
+      {
+        "sector": "Indústria, comércio e serviços",
+        "count": 754,
+        "unhealthy_rate": 0.47878,
+        "cost_rate": 0.29576,
+        "schedule_rate": 0.24403,
+        "quality_rate": 0.24403
+      },
+      {
+        "sector": "Proteção social",
+        "count": 1295,
+        "unhealthy_rate": 0.49653,
+        "cost_rate": 0.3251,
+        "schedule_rate": 0.27568,
+        "quality_rate": 0.24324
+      },
+      {
+        "sector": "Saúde",
+        "count": 971,
+        "unhealthy_rate": 0.49125,
+        "cost_rate": 0.30381,
+        "schedule_rate": 0.2863,
+        "quality_rate": 0.24099
+      },
+      {
+        "sector": "Setor financeiro",
+        "count": 864,
+        "unhealthy_rate": 0.45139,
+        "cost_rate": 0.29051,
+        "schedule_rate": 0.23148,
+        "quality_rate": 0.20949
+      },
+      {
+        "sector": "Tecnologia e comunicações",
+        "count": 648,
+        "unhealthy_rate": 0.49383,
+        "cost_rate": 0.32562,
+        "schedule_rate": 0.26543,
+        "quality_rate": 0.23457
+      },
+      {
+        "sector": "Transportes",
+        "count": 756,
+        "unhealthy_rate": 0.42328,
+        "cost_rate": 0.28175,
+        "schedule_rate": 0.22222,
+        "quality_rate": 0.17725
+      },
+      {
+        "sector": "Água, saneamento e resíduos",
+        "count": 756,
+        "unhealthy_rate": 0.48677,
+        "cost_rate": 0.29894,
+        "schedule_rate": 0.28175,
+        "quality_rate": 0.25265
+      }
+    ],
+    "calibration": [
+      {
+        "count": 1535,
+        "predicted": 0.06787,
+        "observed": 0.0443
+      },
+      {
+        "count": 1511,
+        "predicted": 0.18437,
+        "observed": 0.15685
+      },
+      {
+        "count": 1271,
+        "predicted": 0.3102,
+        "observed": 0.29426
+      },
+      {
+        "count": 1141,
+        "predicted": 0.43655,
+        "observed": 0.44259
+      },
+      {
+        "count": 1076,
+        "predicted": 0.56374,
+        "observed": 0.56134
+      },
+      {
+        "count": 1118,
+        "predicted": 0.68806,
+        "observed": 0.72093
+      },
+      {
+        "count": 1208,
+        "predicted": 0.81408,
+        "observed": 0.86507
+      },
+      {
+        "count": 1180,
+        "predicted": 0.93586,
+        "observed": 0.97966
+      }
+    ],
+    "recommended_model": "logistic",
+    "example": {
+      "budget_usd": 10000000,
+      "planned_months": 36,
+      "checkpoint_pct": 50,
+      "cost_variance_pct": 4,
+      "schedule_delay_pct": 7,
+      "defect_rate_pct": 4,
+      "rework_pct": 9
+    }
+  },
+  "model": {
+    "logistic": {
+      "bias": -0.2303434646714814,
+      "weight": [
+        -0.005322574617766535,
+        0.040790725108008206,
+        -0.047730887198894394,
+        0.6599353543235588,
+        0.6808341582989865,
+        0.410022591833723,
+        0.5119950267641081
+      ],
+      "mean": [
+        7.798518720010405,
+        66.51100060827251,
+        49.95464990537983,
+        2.174692146526088,
+        3.2738692889970262,
+        4.308865909705326,
+        6.260787712895377
+      ],
+      "deviation": [
+        0.5480287870425361,
+        34.06510931253153,
+        17.564396193953986,
+        11.442132366502939,
+        14.425459064923835,
+        3.283905750921975,
+        4.156241400231007
+      ]
+    },
+    "tree": {
+      "feature": 6,
+      "threshold": 6.995,
+      "left": {
+        "feature": 3,
+        "threshold": 5.535,
+        "left": {
+          "feature": 4,
+          "threshold": 7.575,
+          "left": {
+            "feature": 3,
+            "threshold": -1.3849999999999998,
+            "left": {
+              "probability": 0.08354359405663023
+            },
+            "right": {
+              "probability": 0.19259744513593188
+            }
+          },
+          "right": {
+            "feature": 4,
+            "threshold": 17.505000000000003,
+            "left": {
+              "probability": 0.33527019174898315
+            },
+            "right": {
+              "probability": 0.5958188153310104
+            }
+          }
+        },
+        "right": {
+          "feature": 4,
+          "threshold": 11.245000000000001,
+          "left": {
+            "feature": 3,
+            "threshold": 12.745000000000001,
+            "left": {
+              "probability": 0.3641791044776119
+            },
+            "right": {
+              "probability": 0.6214165261382799
+            }
+          },
+          "right": {
+            "feature": 3,
+            "threshold": 13.165,
+            "left": {
+              "probability": 0.694560669456067
+            },
+            "right": {
+              "probability": 0.8908730158730159
+            }
+          }
+        }
+      },
+      "right": {
+        "feature": 4,
+        "threshold": 9.665,
+        "left": {
+          "feature": 3,
+          "threshold": 9.235,
+          "left": {
+            "feature": 5,
+            "threshold": 6.105,
+            "left": {
+              "probability": 0.30945558739255014
+            },
+            "right": {
+              "probability": 0.6090621707060063
+            }
+          },
+          "right": {
+            "feature": 6,
+            "threshold": 8.965,
+            "left": {
+              "probability": 0.6735751295336787
+            },
+            "right": {
+              "probability": 0.8453887884267631
+            }
+          }
+        },
+        "right": {
+          "feature": 3,
+          "threshold": 3.415,
+          "left": {
+            "feature": 5,
+            "threshold": 5.845,
+            "left": {
+              "probability": 0.6331923890063424
+            },
+            "right": {
+              "probability": 0.8295566502463054
+            }
+          },
+          "right": {
+            "feature": 4,
+            "threshold": 18.305,
+            "left": {
+              "probability": 0.8526785714285714
+            },
+            "right": {
+              "probability": 0.955957530475816
+            }
+          }
+        }
+      }
+    },
+    "ranges": {
+      "budget_usd": [
+        2977873.02,
+        910746146.75
+      ],
+      "planned_months": [
+        5.92,
+        135.28
+      ],
+      "checkpoint_pct": [
+        20.0,
+        80.0
+      ],
+      "cost_variance_pct": [
+        -24.28,
+        28.53
+      ],
+      "schedule_delay_pct": [
+        -30.43,
+        37.09
+      ],
+      "defect_rate_pct": [
+        0.0,
+        12.74
+      ],
+      "rework_pct": [
+        0.0,
+        16.57
+      ]
+    },
+    "threshold": 0.5
+  }
+}

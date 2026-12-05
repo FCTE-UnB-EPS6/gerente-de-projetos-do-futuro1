@@ -64,6 +64,16 @@ npx --no-install playwright install chromium
 GPF_TEST_URL=http://127.0.0.1:8000 npm run test:browser
 ```
 
+### Laboratório de saúde de projetos
+
+Abra `/saude` para explorar custos, cronograma e qualidade, comparar modelos e
+testar cenários. O painel oferece a exportação CSV de **50 mil casos
+semissintéticos**, ancorados em metadados públicos de projetos. O
+[guia da massa](docs/dados-projetos.md) explica as fontes e a simulação; o
+[protocolo do benchmark](docs/adr/0007-laboratorio-de-saude-de-projetos.md)
+explica o teste retido e o que os resultados não permitem concluir.
+Nenhuma previsão está validada para um projeto real.
+
 ## Estrutura
 
 ```
