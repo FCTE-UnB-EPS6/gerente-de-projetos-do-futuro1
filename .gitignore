@@ -32,3 +32,6 @@ Thumbs.db
 
 # Node (futuro front-end)
 node_modules/
+
+# Locks locais de implantação do GPF
+/deploy/home/.*.lock
