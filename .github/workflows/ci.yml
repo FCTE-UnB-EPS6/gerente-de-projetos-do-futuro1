@@ -53,7 +53,7 @@ jobs:
         run: |
           docker compose --project-name gpf-home-ci --file deploy/home/compose.yaml up -d --wait --wait-timeout 75 --pull never
           curl --fail --silent --show-error --max-time 5 http://127.0.0.1:18081/health
-      - uses: actions/setup-node@v6
+      - uses: actions/setup-node@v7
         with:
           node-version: "24"
           cache: npm
